@@ -1,0 +1,15 @@
+doctype html
+html
+    head
+        title Головна
+        link(rel="icon" href="/favicon.ico")
+    body(style=`background:${theme === 'dark' ? '#222' : '#fff'}; color:${theme === 'dark' ? '#fff' : '#000'}`)
+        h1 Вітаємо!
+        form(action="/set-theme" method="POST")
+            label Оберіть тему:
+            select(name="theme")
+                option(value="light") Світла
+                option(value="dark") Темна
+            button(type="submit") Зберегти
+        a(href="/login") Увійти
+        a(href="/register") Зареєструватися
